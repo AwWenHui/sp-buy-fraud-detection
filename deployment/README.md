@@ -24,6 +24,7 @@ To fix this, the backend store was moved to Amazon RDS MySQL and the model artif
 deployment/
 ├── Dockerfile
 ├── README.md
+├── screenshots/
 └── .platform/
     └── nginx/
         └── conf.d/
@@ -78,7 +79,6 @@ This describes the setup process. To repeat it, you need your own AWS resources 
 - Set up Amazon S3 as the artifact store for model files.
 - Added the Nginx 200 MB upload limit to fix the `413 Request Entity Too Large` error during model uploads.
 
-## Screenshots
 
 ## Screenshots
 
