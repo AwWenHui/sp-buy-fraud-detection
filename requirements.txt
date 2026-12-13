@@ -1,0 +1,12 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+mlflow==3.18.0
+prefect
+PyMySQL
+python-dotenv
+ipykernel

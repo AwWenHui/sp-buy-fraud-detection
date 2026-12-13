@@ -27,3 +27,17 @@ global-bundle.pem
 
 # Generated MLflow artifacts
 mlartifacts/
+
+# Environment files
+.env.*
+
+# Keep the example configuration
+!.env.example
+
+# Private keys and certificates
+*.key
+*.pem
+
+# Local database files
+*.sqlite
+*.sqlite3
